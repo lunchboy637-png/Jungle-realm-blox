@@ -1,0 +1,6 @@
+{
+  "name": "Emerald Resonance",
+  "description": "Seamless 3D open-world jungle and lagoon exploration game with gliding, swimming, collectible companion pets, egg hatching, and an AI exploration guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
